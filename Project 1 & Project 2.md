@@ -812,6 +812,7 @@
 </html>
 
 # Project 2
+<img width="1200" height="716" alt="image" src="https://github.com/user-attachments/assets/e8bfed7e-3e7a-4353-b1fa-a0168458dd41" />
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c124d19e-458c-464b-8c66-145c09cca919" />
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/566bb821-be0b-4267-895a-2d217cb3c1fa" />
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f4b49a41-ac5d-4420-aae6-70e0203358b8" />
